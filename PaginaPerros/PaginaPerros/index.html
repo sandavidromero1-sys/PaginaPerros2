@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Adopción de Perritos</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header class="encabezado-sitio">
+    <div class="logotipo" aria-hidden="false">
+      <h1 class="site-title">AdoptaUnAmigo</h1>
+      <p class="tagline">Encuentra a tu compañero ideal</p>
+    </div>
+
+    <nav class="nav-header" aria-label="Navegación principal">
+      <a href="#galeria-perros">Perros</a>
+      <a href="#contacto">Contacto</a>
+      <!-- Enlace "Sobre" eliminado intencionalmente -->
+    </nav>
+
+    <div class="acciones-encabezado">
+      <button id="btn-carrito" class="btn-carrito" aria-label="Ver carrito">
+        🛒
+        <span id="contador-carrito" class="insignia" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Caja introductoria: título y explicación breve -->
+    <section class="introduccion">
+      <h2>Perros en adopción</h2>
+      <p>Elige un perrito, dale like y agrégalo al carrito para iniciar el proceso de adopción.</p>
+    </section>
+
+    <!-- Galería: las tarjetas se insertan dinámicamente desde script.js -->
+    <section id="galeria-perros" class="galeria-perros" aria-live="polite">
+      <!-- Tarjetas renderizadas dinámicamente -->
+    </section>
+  </main>
+  <!-- Modal: carrito de adopción (abre/cierra con JS) -->
+  <div id="modal-carrito" class="modal-carrito" aria-hidden="true" role="dialog" aria-labelledby="titulo-carrito">
+    <div class="capa-modal" id="capa-modal"></div>
+    <div class="contenido-modal" role="document">
+      <header class="encabezado-modal">
+        <h3 id="titulo-carrito">Carrito de Adopción</h3>
+        <button id="cerrar-modal" class="btn-cerrar" aria-label="Cerrar carrito">✖</button>
+      </header>
+
+      <div class="cuerpo-modal" id="items-carrito">
+        <!-- Items del carrito -->
+      </div>
+
+      <footer class="pie-modal">
+        <div class="fila-total">
+          <span>Total:</span>
+          <strong id="total-carrito">$0</strong>
+        </div>
+        <div class="acciones-modal">
+          <button id="vaciar-carrito" class="btn secundario">Vaciar carrito</button>
+          <button id="proceder-adopcion" class="btn primario">Proceder con la Adopción</button>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Footer: información de la organización y contacto -->
+  <footer class="pie-principal" id="site-footer">
+    <div class="footer-cards" aria-label="Información de la organización">
+      <div class="footer-card" id="sobre-nosotros">
+        <h4>AdoptaUnAmigo</h4>
+        <p>Organización dedicada a la protección y adopción responsable de perros. Voluntariado y programas de difusión.</p>
+      </div>
+
+      <div class="footer-card" id="contacto">
+        <h4>Contacto</h4>
+        <p>Tel: +54 9 11 1234 5678<br>Email: contacto@adoptaperros.org<br>Av. Ejemplo 123, Ciudad</p>
+      </div>
+
+      <div class="footer-card" id="horario">
+        <h4>Horario</h4>
+        <p>Lun - Vie: 09:00 - 18:00<br>Sáb: 10:00 - 14:00<br>Dom: Cerrado</p>
+      </div>
+    </div>
+
+    <div class="pie-sitio">
+      <p>Pagina para adoptar perritos</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
